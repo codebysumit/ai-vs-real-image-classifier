@@ -1,0 +1,10 @@
+torch
+timm
+albumentations
+datasets
+Pillow
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
